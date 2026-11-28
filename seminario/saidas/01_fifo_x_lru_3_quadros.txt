@@ -1,0 +1,50 @@
+
+=== FIFO ===
+Passo  Ref  Quadros          Resultado  Vítima
+    1    7  7 - -            FALTA      
+    2    0  7 0 -            FALTA      
+    3    1  7 0 1            FALTA      
+    4    2  2 0 1            FALTA      7
+    5    0  2 0 1            acerto     
+    6    3  2 3 1            FALTA      0
+    7    0  2 3 0            FALTA      1
+    8    4  4 3 0            FALTA      2
+    9    2  4 2 0            FALTA      3
+   10    3  4 2 3            FALTA      0
+   11    0  0 2 3            FALTA      4
+   12    3  0 2 3            acerto     
+   13    2  0 2 3            acerto     
+   14    1  0 1 3            FALTA      2
+   15    2  0 1 2            FALTA      3
+   16    0  0 1 2            acerto     
+   17    1  0 1 2            acerto     
+   18    7  7 1 2            FALTA      0
+   19    0  7 0 2            FALTA      1
+   20    1  7 0 1            FALTA      2
+Faltas de página: 15/20  (taxa = 75%)
+
+=== LRU ===
+Passo  Ref  Quadros          Resultado  Vítima
+    1    7  7 - -            FALTA      
+    2    0  7 0 -            FALTA      
+    3    1  7 0 1            FALTA      
+    4    2  2 0 1            FALTA      7
+    5    0  2 0 1            acerto     
+    6    3  2 0 3            FALTA      1
+    7    0  2 0 3            acerto     
+    8    4  4 0 3            FALTA      2
+    9    2  4 0 2            FALTA      3
+   10    3  4 3 2            FALTA      0
+   11    0  0 3 2            FALTA      4
+   12    3  0 3 2            acerto     
+   13    2  0 3 2            acerto     
+   14    1  1 3 2            FALTA      0
+   15    2  1 3 2            acerto     
+   16    0  1 0 2            FALTA      3
+   17    1  1 0 2            acerto     
+   18    7  1 0 7            FALTA      2
+   19    0  1 0 7            acerto     
+   20    1  1 0 7            acerto     
+Faltas de página: 12/20  (taxa = 60%)
+
+Resumo (3 quadros): FIFO = 15 faltas | LRU = 12 faltas
